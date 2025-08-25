@@ -1,0 +1,4 @@
+rootProject.name = 'spring-kafka-redis-root-project'
+
+include "newsa-api"
+include "worker-service"
